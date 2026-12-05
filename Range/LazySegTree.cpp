@@ -157,8 +157,7 @@ private:
 
         assert(left <= ql && qr <= right);
 
-        if (ql == left && qr == right)
-            return tree[idx];
+        if (ql == left && qr == right) return tree[idx];
 
         push(idx, left, right);
 
